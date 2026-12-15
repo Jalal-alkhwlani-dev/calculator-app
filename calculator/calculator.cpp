@@ -7,7 +7,7 @@ int main()
     double num1, num2, result;
     char op;
     char again;
-
+     char op2;
     do
     {
         cout << "\n===== Calculator =====\n";
